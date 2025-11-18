@@ -1,0 +1,21 @@
+/* Reset default margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Header styling */
+header {
+    background-color: blanchedalmond;
+    font-size: x-large;
+    height: 100px;
+    text-align: center;
+    line-height: 100px;
+    margin-left: 30px;
+}
+
+/* Optional: Heading styles */
+h1, h2, h3 {
+    margin-left: 30px;
+    font-family: Arial, sans-serif;
+}
